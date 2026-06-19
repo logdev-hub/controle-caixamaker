@@ -268,6 +268,57 @@ body {
   font-weight: 800;
 }
 
+.quick-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 30px 0 38px;
+}
+
+.quick-step {
+  display: grid;
+  gap: 10px;
+  min-height: 230px;
+  align-content: start;
+  padding: 22px;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  background: var(--branco);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.quick-step span {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--laranja);
+  color: var(--branco);
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.quick-step h2 {
+  margin: 0;
+  color: var(--azul);
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.quick-step p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.quick-guide .flow-step span {
+  width: 58px;
+  font-size: 0.78rem;
+  border-radius: 8px;
+}
+
 .pop-feature {
   border: 2px solid var(--laranja);
   background: #fffdf8;
@@ -406,6 +457,7 @@ footer p {
   .grid-4,
   .grid-3,
   .responsibility-grid,
+  .quick-steps,
   .pop-grid {
     grid-template-columns: 1fr;
   }
